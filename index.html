@@ -45,8 +45,10 @@ header .btn{min-height:50px;padding:0 24px;font-size:16px}
 @media(max-width:960px){header nav{display:none}}
 .hero{padding:0 max(.8vw,8px)}
 .hb{position:relative;border-radius:28px 28px 0 0;overflow:hidden;min-height:min(88vh,860px);background:#2a2622;color:#F2F0EB;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(24px,3.6vw,56px)}
-.hb>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
-.hb::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,13,12,.82) 0%,rgba(14,13,12,.45) 55%,rgba(14,13,12,.15) 100%)}
+.hb{background:#131313}.hb>img{position:absolute;top:0;right:0;width:50%;height:100%;object-fit:cover;object-position:50% 20%}
+.hb::after{content:"";position:absolute;top:0;bottom:0;right:0;width:50%;background:linear-gradient(90deg,#131313 0%,rgba(19,19,19,.75) 18%,rgba(19,19,19,.3) 38%,rgba(19,19,19,0) 60%),linear-gradient(0deg,rgba(19,19,19,.6) 0%,rgba(19,19,19,0) 30%)}
+.hb .hm>div:first-child{max-width:48%}.hero .hb h1{font-size:clamp(40px,4.6vw,76px)}.hb .glass{display:none}
+@media(max-width:900px){.hb{padding-top:0}.hb>img{position:relative;width:auto;max-width:none;align-self:stretch;margin:0 calc(-1*clamp(24px,3.6vw,56px)) 24px;height:58vh;order:-1}.hb::after{width:100%;height:58vh;bottom:auto;background:linear-gradient(0deg,#131313 0%,rgba(19,19,19,0) 40%)}.hb .hm>div:first-child{max-width:none}.hero .hb h1{font-size:clamp(38px,10vw,56px)}}
 .hb>*{position:relative;z-index:1}
 .ht{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;border:1px solid rgba(255,255,255,.28);background:rgba(20,20,20,.35);font:500 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase}
@@ -219,7 +221,7 @@ footer .bt{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;ma
 </div></header>
 
 <div class="hero" id="topo"><div class="hb">
-  <img src="img/hero.jpg" alt="" data-fallback="fotos/site.jpg">
+  <img src="fotos/slide.jpg" alt="Rodrigo, fundador da RAVOIH">
   <div class="ht"><span class="pill">Estratégia · Portfólio · Posicionamento</span><span class="loc">Mercado de cosméticos — Brasil</span></div>
   <div class="hm">
     <div>
