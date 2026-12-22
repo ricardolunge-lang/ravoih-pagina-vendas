@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEO de Marcas | Mentoria com Rodrigo Ravoih</title>
+<meta name="description" content="Mentoria individual para quem quer estruturar, lançar ou expandir uma marca de cosméticos, com quem tem 22 anos de indústria.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--k:#14110C;--p:#1F1C17;--w:#fff;--g:#D3A65C;--m:#A39E94;--l:rgba(255,255,255,.13);--c:#E3E2E0;--rail:clamp(184px,15vw,250px);--x:clamp(20px,2.4vw,40px)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{font:400 18px/1.45 'Space Grotesk',system-ui,sans-serif;letter-spacing:-.02em;background:var(--k);color:var(--w);-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}ul,ol{list-style:none}
+h1,h2{font-weight:300;text-transform:uppercase;letter-spacing:-.045em;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(34px,4.4vw,68px)}h3{font-weight:400;letter-spacing:-.035em;line-height:1.05}
+mark{background:linear-gradient(var(--w),var(--w)) 0 52%/100% 80% no-repeat;color:var(--k);padding:0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+
+/* grade com trilho lateral */
+.s{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);position:relative}
+.s>.r{padding:clamp(56px,7vw,110px) 16px 0 var(--x);border-right:1px solid var(--l)}
+.s>.b{padding:clamp(56px,7vw,110px) var(--x)}
+.tag{font-weight:500;font-size:15px;line-height:1.2;text-transform:uppercase;white-space:nowrap}
+.tag::before{content:"[ "}.tag::after{content:" ]"}
+.lt{background:#fff;color:var(--k);--l:rgba(20,17,12,.14);--m:#6f6a61}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:64px;padding:12px 30px;font:500 17px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.03em;text-transform:uppercase;text-align:center;background:var(--g);color:var(--k);border:0;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:#fff}.lt .btn{background:var(--k);color:#fff}.lt .btn:hover{background:#3a342a}
+.cr{--q:currentColor;background:linear-gradient(var(--q),var(--q)) 0 0/9px 1px,linear-gradient(var(--q),var(--q)) 0 0/1px 9px,linear-gradient(var(--q),var(--q)) 100% 0/9px 1px,linear-gradient(var(--q),var(--q)) 100% 0/1px 9px,linear-gradient(var(--q),var(--q)) 0 100%/9px 1px,linear-gradient(var(--q),var(--q)) 0 100%/1px 9px,linear-gradient(var(--q),var(--q)) 100% 100%/9px 1px,linear-gradient(var(--q),var(--q)) 100% 100%/1px 9px;background-repeat:no-repeat}
+.btn.cr{color:var(--g);background-color:transparent}.btn.cr:hover{color:#fff}
+
+/* topo */
+header{position:absolute;inset:0 0 auto;z-index:5;display:grid;grid-template-columns:var(--rail) minmax(0,1fr);align-items:center;height:72px}
+.wm{padding-left:var(--x);font-weight:700;font-size:20px;letter-spacing:-.04em;text-transform:uppercase;white-space:nowrap;line-height:1}.wm i{font-style:normal;font-weight:300}
+header nav{display:flex;align-items:center;gap:32px;padding-left:var(--x);font-weight:500;font-size:16px;text-transform:uppercase}
+header nav a{color:#d6d2ca}header nav a:hover{color:#fff}
+header nav .bk{margin-left:auto;background:#fff;color:var(--k);padding:14px 26px;line-height:1}header nav .bk:hover{background:var(--g);color:var(--k)}
+
+/* hero */
+.hero{min-height:100svh;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-1}.hero .bg img{object-position:75% 60%}
+.hero .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,12,.35) 0,rgba(20,17,12,.25) 55%,var(--k) 100%)}
+.hero>.r{display:flex;flex-direction:column;justify-content:flex-end;gap:clamp(40px,9vh,110px);padding-bottom:40px;font-size:16px;line-height:1.15;color:#c9c4ba}
+.hero>.r a{color:#fff;font-weight:500;text-transform:uppercase}
+.hero>.b{padding-top:104px;padding-bottom:40px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.hero h1{font-size:clamp(36px,4.5vw,76px);max-width:19ch}
+.mid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:var(--x);align-items:end}
+.vsl{position:relative;display:block;width:100%;max-width:calc((100svh - 400px)*1.7778);min-width:min(100%,520px);aspect-ratio:16/9;background:#0b0a08;border:0;color:#fff;cursor:pointer;padding:0;font:inherit;text-align:left}
+.vsl img{object-position:50% 14%;opacity:.8}
+.vsl .pl{position:absolute;left:0;bottom:0;width:88px;height:88px;background:var(--g);display:grid;place-items:center;transition:background .2s}.vsl:hover .pl{background:#fff}
+.vsl svg{width:30px;fill:var(--k)}
+.vsl .cap{position:absolute;left:108px;bottom:34px;font-weight:500;font-size:15px;text-transform:uppercase}
+.act{display:grid;gap:14px}.act p{font-size:19px;line-height:1.2;margin-bottom:10px}
+
+/* manifesto */
+.big{font-size:clamp(25px,2.75vw,44px);line-height:1.14;letter-spacing:-.04em;max-width:26em}
+
+/* branco: numeros */
+.num{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(32px,6vw,100px)}
+.num>div:first-child{display:flex;flex-direction:column;justify-content:space-between;gap:56px}
+.num p.t{font-size:clamp(20px,1.6vw,25px);line-height:1.25;color:var(--m);max-width:27em}.num p.t b{color:var(--k);font-weight:600}
+.num .ph{aspect-ratio:4/3.3}
+.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.st b{display:block;font-weight:400;font-size:clamp(34px,3.5vw,56px);line-height:1;letter-spacing:-.06em}.st b small{font-size:.42em;font-weight:700;letter-spacing:-.03em;text-transform:uppercase}
+.st span{display:block;margin-top:10px;font-size:17px;line-height:1.2}
+
+/* cards horizontais */
+.hd{max-width:16em;margin-bottom:clamp(36px,4vw,64px)}
+.rows{display:grid;gap:32px}
+.row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:var(--p);min-height:clamp(320px,29vw,460px)}
+.row>div:first-child{padding:clamp(26px,3vw,48px);display:flex;flex-direction:column;justify-content:space-between;gap:48px}
+.row .tag{color:#8f897e}.row h3{font-size:clamp(28px,2.7vw,42px);max-width:13em}.row p{margin-top:20px;font-size:clamp(18px,1.4vw,21px);line-height:1.3;max-width:25em}
+.row .ph{position:relative;min-height:0}.row .ph img{position:absolute;inset:0}
+
+/* metodo: nos ligados */
+.met{background:linear-gradient(rgba(20,17,12,.86),rgba(20,17,12,.97)),url(img/fabrica.jpg) center/cover;padding:clamp(64px,8vw,120px) var(--x);text-align:center}
+.met h2{margin:22px auto 20px;max-width:15em}.met>p{max-width:29em;margin:0 auto clamp(44px,5vw,76px);font-size:20px;line-height:1.3}
+.net{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));max-width:1500px;margin:0 auto;text-align:left}
+.net li{position:relative;padding:0 9px}
+.net li:nth-child(even){padding-top:96px}
+.net .n{position:relative;border:1px solid #d9d5cc;background:var(--k);padding:20px 18px;min-height:228px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;height:228px}
+.net li:not(:last-child)::after{content:"";position:absolute;left:calc(100% - 9px);width:18px;top:162px;border-top:1px solid var(--g)}
+.net .tag{color:var(--g)}.net h3{font-weight:600;font-size:18px;text-transform:uppercase}.net p{font-size:15.5px;line-height:1.25;color:#cbc6bc;margin-top:8px}
+
+/* oferta */
+.of{background:var(--c);color:var(--k);padding:clamp(48px,5vw,84px) var(--x);--l:rgba(20,17,12,.2)}
+.of>.tag{margin-bottom:clamp(32px,4vw,60px)}
+.og{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) minmax(0,1.1fr);gap:clamp(28px,4vw,70px)}
+.of .btn{background:var(--k);color:#fff;width:100%}.of .btn:hover{background:#3a342a}
+.og h2{font-size:clamp(38px,4vw,62px)}.og .a{display:flex;flex-direction:column;justify-content:space-between;gap:36px}.og .a p{margin-top:20px;font-size:19px;line-height:1.3}
+.og .ph{aspect-ratio:4/5;max-height:560px;width:100%}
+.br{border:1px solid var(--k);border-width:1px 1px 1px 0;position:relative;padding:28px 32px 28px 0}
+.br::before,.br::after{content:"";position:absolute;left:0;right:26px;height:1px;background:var(--c)}.br::before{top:-1px}.br::after{bottom:-1px}
+.br h3{font-size:18px;margin-bottom:22px}.br li{padding-left:28px;position:relative;margin-bottom:15px;font-size:18px;line-height:1.25}.br li::before{content:"";position:absolute;left:4px;top:.5em;width:6px;height:6px;background:var(--k)}
+.pr{margin-top:26px}.pr b{display:block;font-weight:400;font-size:clamp(38px,3.6vw,56px);letter-spacing:-.06em;line-height:1.1}.pr span{font-size:16px;line-height:1.3;display:block}
+.cur{display:flex;justify-content:space-between;align-items:center;gap:20px 40px;flex-wrap:wrap;margin-top:clamp(40px,5vw,70px);padding-top:26px;border-top:1px solid var(--l)}
+.cur p{max-width:42em}.cur a{font-weight:600;text-transform:uppercase;border-bottom:1px solid;padding:8px 0}
+
+/* sobre */
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(32px,5vw,84px);align-items:end}
+.ab .ph{aspect-ratio:4/5}.ab p{margin-top:24px;font-size:clamp(19px,1.5vw,23px);line-height:1.3;color:#d8d4cb;max-width:28em}
+.ab dl{margin-top:44px;border-top:1px solid var(--l)}.ab dl div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--l)}.ab dt{color:var(--m)}
+
+details{border-top:1px solid var(--l)}details:last-child{border-bottom:1px solid var(--l)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:26px 0;font-size:clamp(20px,1.8vw,28px);line-height:1.15;letter-spacing:-.035em}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-weight:300;font-size:1.3em;line-height:.9}details[open] summary::after{content:"–"}
+details p{padding:0 40px 28px 0;color:var(--m);max-width:40em;font-size:19px}
+
+/* aplicacao */
+.ap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-top:1px solid var(--l)}
+.ap>*{padding:clamp(56px,6.5vw,104px) var(--x)}.ap>form{border-left:1px solid var(--l)}
+.ap>div p{margin-top:28px;font-size:clamp(20px,1.6vw,25px);line-height:1.25;max-width:22em}
+form h3{font-weight:600;font-size:clamp(25px,2.3vw,38px);text-transform:uppercase;margin-bottom:40px}
+form label{display:block;margin-bottom:18px;font-size:16px;color:#c9c4ba}
+form input,form select,form textarea{display:block;width:100%;min-width:0;margin-top:8px;font:400 18px/1.3 'Space Grotesk',sans-serif;letter-spacing:-.02em;color:#fff;background:var(--p);border:1px solid transparent;border-radius:0;padding:18px 20px}
+form input:focus,form select:focus,form textarea:focus{outline:0;border-color:var(--g)}form textarea{min-height:120px;resize:vertical}form .btn{width:100%;margin-top:10px}
+#ok{display:none;margin-top:16px;padding:16px 20px;border:1px solid var(--g);font-size:16px}
+footer{border-top:1px solid var(--l);padding:32px var(--x);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--m);font-size:15px}footer .wm{padding:0;color:#fff}
+
+@media(max-width:1100px){.net{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:18px}.net li:nth-child(even){padding-top:0}.net li::after{top:114px!important}.net li:nth-child(3)::after{display:none}.og{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.og .ph{display:none}.mid{grid-template-columns:minmax(0,1fr)}.act{grid-template-columns:1fr 1fr}.act p{grid-column:1/-1}header nav a:not(.bk){display:none}}
+@media(max-width:760px){
+body{font-size:17px}.s{grid-template-columns:minmax(0,1fr)}.s>.r{border:0;padding:56px var(--x) 0}.s>.b{padding-top:24px;padding-bottom:56px}
+header{display:flex;justify-content:space-between;height:64px;padding-right:var(--x)}header nav{padding:0}header nav .bk{padding:12px 16px;font-size:14px}.wm{font-size:18px}
+.hero{min-height:0}.hero>.r{display:none}.hero>.b{padding-top:88px;padding-bottom:32px;gap:22px}.hero h1{font-size:clamp(29px,8.9vw,46px)}.hero .bg img{object-position:78% 50%}
+.vsl{max-width:none;min-width:0}.vsl .pl{width:64px;height:64px}.vsl svg{width:22px}.vsl .cap{left:78px;bottom:23px;font-size:14px}
+.mid{gap:20px}.act{grid-template-columns:minmax(0,1fr);gap:10px}.act p{order:3;margin:8px 0 0;font-size:17px}.btn{min-height:58px;font-size:16px;padding:12px 18px}
+.num,.row,.og,.ab,.ap{grid-template-columns:minmax(0,1fr)}.st{gap:14px}.st span{font-size:14.5px}.st b{font-size:30px}
+.row{min-height:0}.row .ph{aspect-ratio:4/3;order:-1}.rows{gap:20px}
+.net{grid-template-columns:minmax(0,1fr);row-gap:0}.net li{padding:0 0 18px!important}.net .n{height:auto;min-height:0;gap:26px}.net li:not(:last-child)::after{display:block!important;left:50%;top:auto!important;bottom:0;width:0;height:18px;border:0;border-left:1px solid var(--g)}
+.ap>form{border-left:0;border-top:1px solid var(--l)}.ab dl div{grid-template-columns:100px minmax(0,1fr)}details p{padding-right:0;font-size:17px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style></head><body>
+<header><a class="wm" href="#">CEO <i>de</i> Marcas</a><nav aria-label="Principal"><a href="#entrega">Mentoria</a><a href="#metodo">Método</a><a href="#oferta">Investimento</a><a href="#rodrigo">Rodrigo</a><a class="bk" href="#aplicar">Quero aplicar</a></nav></header>
+
+<main>
+<section class="s hero">
+  <div class="bg"><img src="img/dark.jpg" alt=""></div>
+  <div class="r"><p>Mentoria individual<br>com Rodrigo Ravoih</p><a href="#manifesto">Role ↓</a></div>
+  <div class="b">
+    <h1>Tire sua marca de cosméticos do papel e <mark>coloque na prateleira</mark></h1>
+    <div class="mid">
+      <button class="vsl" id="vsl" type="button" aria-label="Assistir ao vídeo de apresentação"><img src="fotos/slide.jpg" alt=""><span class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></span><span class="cap" id="vcap">Assista ao vídeo</span></button>
+      <div class="act"><p>Estratégia, portfólio e fornecedores no lugar certo, com quem tem 22 anos de indústria cosmética.</p><a class="btn" href="#aplicar">Quero aplicar</a><a class="btn cr" href="#entrega">Ver a mentoria</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="manifesto"><div class="r"><p class="tag">A mentoria</p></div><div class="b"><p class="big">Bons produtos existem aos montes. O que falta é <mark>estrutura</mark> para transformar isso em uma marca que cresce. Muitos empresários têm boas ideias, mas travam na hora de organizar fornecedores, montar o portfólio e decidir o próximo passo. A CEO de Marcas olha o negócio inteiro, da fórmula ao ponto de venda.</p></div></section>
+
+<section class="lt"><div class="b" style="padding:clamp(56px,6vw,96px) var(--x)"><div class="num">
+  <div><p class="t">Quem conduz já passou pelo chão de fábrica e pelas áreas técnica, comercial e estratégica. A única pergunta é: <b>qual é a próxima decisão da sua marca?</b></p>
+  <div class="st"><div><b>22 <small>anos</small></b><span>de indústria cosmética</span></div><div><b>+500</b><span>marcas atendidas, direta e indiretamente</span></div><div><b>3 <small>meses</small></b><span>de ciclo inicial</span></div></div></div>
+  <div class="ph"><img src="img/lab.jpg" alt="Bancada de laboratório com cremes e frascos"></div>
+</div></div></section>
+
+<section class="s" id="entrega"><div class="r"><p class="tag">O que você recebe</p></div><div class="b">
+  <h2 class="hd">Sua marca, vista <mark>por inteiro</mark></h2>
+  <div class="rows">
+    <article class="row"><div><p class="tag">Diagnóstico</p><div><h3>Sabe o que está travando a sua marca?</h3><p>Análise inicial da marca ou empresa: portfólio, operação e fornecedores como estão hoje. Dela sai um plano estratégico feito para o seu negócio.</p></div></div><div class="ph"><img src="img/hero.jpg" alt="Mesa de reunião com embalagens e projetos"></div></article>
+    <article class="row"><div><p class="tag">Fornecedores</p><div><h3>Em dúvida sobre com quem fabricar?</h3><p>Orientação sobre fornecedores, fabricantes e terceirização, com o olhar de quem conhece o processo por dentro.</p></div></div><div class="ph"><img src="img/fabrica.jpg" alt="Linha de envase de frascos"></div></article>
+    <article class="row"><div><p class="tag">Portfólio</p><div><h3>Muitos produtos e pouca direção?</h3><p>Análise e desenvolvimento do portfólio, com uma marca clara, diferenciada e protegida na prateleira.</p></div></div><div class="ph"><img src="img/prateleira.jpg" alt="Prateleira com linha de cosméticos"></div></article>
+  </div>
+</div></section>
+
+<section class="met" id="metodo"><p class="tag">Método</p><h2>Seis etapas, uma ligada à outra</h2><p>As decisões entram em ordem e o progresso fica visível, do primeiro encontro ao crescimento.</p>
+  <ol class="net">
+    <li><div class="n"><span class="tag">01</span><div><h3>Diagnosticar</h3><p>A marca e a operação como estão hoje.</p></div></div></li>
+    <li><div class="n"><span class="tag">02</span><div><h3>Priorizar</h3><p>O que trava e o que gera resultado primeiro.</p></div></div></li>
+    <li><div class="n"><span class="tag">03</span><div><h3>Planejar</h3><p>Plano personalizado, com decisões em ordem.</p></div></div></li>
+    <li><div class="n"><span class="tag">04</span><div><h3>Estruturar</h3><p>Portfólio, fabricantes e processos.</p></div></div></li>
+    <li><div class="n"><span class="tag">05</span><div><h3>Posicionar</h3><p>Marca clara, diferenciada e protegida.</p></div></div></li>
+    <li><div class="n"><span class="tag">06</span><div><h3>Crescer</h3><p>Novas oportunidades e o próximo ciclo.</p></div></div></li>
+  </ol>
+</section>
+
+<section class="of" id="oferta"><p class="tag">Investimento</p>
+  <div class="og">
+    <div class="a"><div><h2>CEO de Marcas</h2><p>Para empreendedores, fabricantes e distribuidores que querem organizar ou expandir a marca, e para quem quer lançar a própria com acompanhamento próximo.</p>
+      <div class="pr"><span>A partir de</span><b>R$ 30.000</b><span>Ciclo inicial de 3 meses, extensível. Condições em proposta personalizada.</span></div></div>
+      <a class="btn" href="#aplicar">Quero aplicar</a></div>
+    <div class="ph"><img src="fotos/conselheiro.jpg" alt="Rodrigo Ravoih sentado, sorrindo"></div>
+    <div class="br"><h3>O que está incluso:</h3><ul><li>Diagnóstico inicial da marca ou empresa</li><li>Planejamento estratégico personalizado</li><li>Encontros individuais e acompanhamento</li><li>Análise e desenvolvimento de portfólio</li><li>Fornecedores, fabricantes e terceirização</li><li>Suporte estratégico entre os encontros</li></ul></div>
+  </div>
+  <div class="cur"><p>Quer conduzir o projeto por conta própria? O curso gravado Cosméticos do Zero à Prateleira custa 12 × R$ 97,70 ou R$ 977 à vista.</p><a href="#checkout" id="checkout">Comprar o curso →</a></div>
+</section>
+
+<section class="s" id="rodrigo"><div class="r"><p class="tag">Quem conduz</p></div><div class="b"><div class="ab">
+  <div class="ph"><img src="fotos/mesa.jpg" alt="Rodrigo Ravoih à mesa"></div>
+  <div><h2>Rodrigo <mark>Ravoih</mark></h2><p>Químico e cosmetólogo, com 22 anos do chão de fábrica às áreas técnicas, comerciais e estratégicas da indústria cosmética.</p>
+  <dl><div><dt>Formação</dt><dd>Química, Medalha Lavoisier</dd></div><div><dt>Indústria</dt><dd>Controle de qualidade, P&amp;D e embalagens</dd></div><div><dt>Negócios</dt><dd>Marcas e propriedade intelectual</dd></div></dl></div>
+</div></div></section>
+
+<section class="s lt" id="duvidas"><div class="r"><p class="tag">Dúvidas</p></div><div class="b">
+  <details open><summary>Preciso já ter uma marca?</summary><p>Não. A mentoria atende quem já tem marca ou empresa e também quem quer lançar a própria com acompanhamento próximo.</p></details>
+  <details><summary>Quanto tempo dura?</summary><p>O ciclo inicial é de 3 meses, com extensão para 6 meses ou mais conforme os objetivos do negócio.</p></details>
+  <details><summary>Como funciona o pagamento?</summary><p>O investimento parte de R$ 30.000 para o ciclo inicial. As condições são definidas em proposta comercial personalizada.</p></details>
+  <details><summary>Qual a diferença para o curso?</summary><p>A mentoria é individual e ao vivo, com plano feito para o seu negócio. O curso é gravado, com 12 meses de acesso, para você conduzir o projeto sozinho.</p></details>
+</div></section>
+
+<section class="ap" id="aplicar">
+  <div><h2>Vamos colocar sua marca na <mark>prateleira</mark></h2><p>Conte o momento do seu negócio. A equipe analisa cada aplicação e retorna para agendar uma conversa.</p></div>
+  <form id="f" novalidate><h3>Faça sua aplicação</h3>
+    <label>Nome<input id="nome" autocomplete="name"></label>
+    <label>E-mail<input id="email" type="email" autocomplete="email"></label>
+    <label>Telefone<input type="tel" autocomplete="tel"></label>
+    <label>Marca ou empresa<input autocomplete="organization"></label>
+    <label>Momento do negócio<select><option>Quero lançar minha marca</option><option>Já tenho marca e quero estruturar</option><option>Quero expandir</option><option>Sou fabricante ou distribuidor</option></select></label>
+    <label>Principal desafio hoje<textarea></textarea></label>
+    <button class="btn" type="submit">Enviar aplicação</button>
+    <div id="ok" role="status"></div>
+  </form>
+</section>
+</main>
+<footer><span class="wm">CEO <i>de</i> Marcas</span><span>© 2026 · Mentoria com Rodrigo Ravoih</span></footer>
+<script>
+const $=i=>document.getElementById(i);
+$('vsl').onclick=()=>{$('vcap').textContent='Prévia: o vídeo entra aqui'};
+$('checkout').onclick=e=>{e.preventDefault();e.target.textContent='Prévia: falta o link do checkout'};
+$('f').onsubmit=e=>{e.preventDefault();const o=$('ok');o.style.display='block';if(!$('nome').value.trim()){o.textContent='Preencha o seu nome.';return $('nome').focus()}if(!/.+@.+\..+/.test($('email').value)){o.textContent='Preencha um e-mail válido.';return $('email').focus()}o.textContent='Prévia: o formulário ainda não está conectado e nada foi enviado.'};
+</script>
+</body></html>
